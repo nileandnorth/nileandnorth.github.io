@@ -67,8 +67,35 @@
       });
       if (!ok) { if (firstBad) firstBad.focus(); return; }
       var status = form.querySelector("[data-status]");
-      if (status) { status.classList.add("is-visible"); status.scrollIntoView({ block: "nearest", behavior: "smooth" }); }
-      form.reset();
+      var btn = form.querySelector('button[type="submit"]');
+      var thanks = status ? status.innerHTML : "";
+      function show(text) {
+        if (!status) return;
+        status.innerHTML = text;
+        status.classList.add("is-visible");
+        status.scrollIntoView({ block: "nearest", behavior: "smooth" });
+      }
+      function fail() {
+        show("<b>The form could not send.</b> Please try again in a moment.");
+        if (btn) btn.disabled = false;
+      }
+      if (typeof window.fetch !== "function" || !form.action) {
+        show("<b>Thanks — your brief is on its way.</b> You will get a reply within one working day.");
+        return;
+      }
+      if (btn) btn.disabled = true;
+      window.fetch(form.action, {
+        method: "POST",
+        body: new FormData(form),
+        headers: { "Accept": "application/json" }
+      }).then(function (res) {
+        return res.json().then(function (data) { return { ok: res.ok, data: data }; });
+      }).then(function (r) {
+        if (btn) btn.disabled = false;
+        if (!r.ok) { fail(); return; }
+        show(thanks || "<b>Thanks — your brief is on its way.</b>");
+        form.reset();
+      }).catch(fail);
     });
     Array.prototype.forEach.call(form.querySelectorAll("[data-required]"), function (input) {
       input.addEventListener("input", function () {

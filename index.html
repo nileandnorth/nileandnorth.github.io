@@ -304,7 +304,8 @@
         </div>
       </div>
       <div class="reveal">
-        <form class="form-card" data-contact-form novalidate>
+        <form class="form-card" data-contact-form action="https://formspree.io/f/xaejpdzq" method="POST" novalidate>
+          <input type="hidden" name="_subject" value="New brief from the Nile &amp; North site">
           <div class="form-grid">
             <div class="field">
               <label for="c-name">Your name</label>
@@ -337,12 +338,12 @@
             </div>
             <div class="span-2">
               <button class="btn btn--accent" type="submit" style="width:100%">Send the brief <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
-              <span class="endpoint-note"><b>Setup note (delete before launch):</b> this form posts to <code>FORM_ENDPOINT</code> — replace it at deployment with the form service address (Formspree, Netlify Forms or your own handler) and add the studio email in the same step.</span>
+              <span class="hint">Goes straight to the studio inbox. No newsletter, no sharing.</span>
             </div>
           </div>
           <div class="form-status" data-status role="status">
-            <b>Demo form — nothing was sent.</b>
-            On the live site this would reach the studio inbox and you would get a reply within one working day.
+            <b>Thanks — your brief is on its way.</b>
+            You will get a reply within one working day.
           </div>
         </form>
       </div>
