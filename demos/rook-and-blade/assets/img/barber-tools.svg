@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 760" width="900" height="760" role="img"><defs><filter id="g" x="0" y="0" width="100%" height="100%"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="3" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/><feComponentTransfer><feFuncA type="linear" slope=".32"/></feComponentTransfer></filter><filter id="b" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="28"/></filter><filter id="b2" x="-20%" y="-20%" width="140%" height="140%"><feGaussianBlur stdDeviation="9"/></filter><linearGradient id="t" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#1A1A1E"/><stop offset="1" stop-color="#0E0E10"/></linearGradient></defs>
+  <rect width="900" height="760" fill="#0E0E10"/>
+  <rect width="900" height="760" fill="url(#t)"/>
+  <g filter="url(#b)" opacity=".3"><circle cx="630" cy="228" r="315" fill="#B8412C"/></g>
+  <g transform="translate(450 395.2) rotate(-14)" opacity=".95">
+    <path d="M-252.00000000000003 15.200000000000001 h 306" stroke="#F4F1EA" stroke-width="10.8" stroke-linecap="round"/>
+    <path d="M54 15.200000000000001 l 54 -38 l 54 38 l -54 38 z" fill="#F4F1EA" opacity=".9"/>
+    <g stroke="#F4F1EA" stroke-width="9" stroke-linecap="round" opacity=".75">
+      <path d="M-162 91.2 l 144 -60.800000000000004"/><path d="M-90 121.60000000000001 l 144 -60.800000000000004"/>
+    </g>
+    <circle cx="-252.00000000000003" cy="15.200000000000001" r="27" fill="none" stroke="#F4F1EA" stroke-width="9" opacity=".85"/>
+    <circle cx="-180" cy="15.200000000000001" r="27" fill="none" stroke="#F4F1EA" stroke-width="9" opacity=".85"/>
+  </g>
+  <g transform="translate(450 547.1999999999999) rotate(8)" opacity=".9">
+    <rect x="-198" y="0" width="396" height="38" rx="7.6000000000000005" fill="#B8412C" opacity=".9"/>
+    <path d="M-198 38 h 396" stroke="#F4F1EA" stroke-width="2" opacity=".5"/>
+  </g>
+  <rect width="900" height="760" filter="url(#g)" opacity=".28"/>
+  </svg>

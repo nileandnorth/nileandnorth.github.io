@@ -1,0 +1,713 @@
+<!doctype html>
+<html lang="en" data-skin="restaurant">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aurelia — Coastal Mediterranean Kitchen in Savannah, GA</title>
+  <meta name="description" content="Wood-fired Mediterranean cooking, natural wine and a candlelit room on Bay Street. Dinner Tuesday to Saturday, brunch on Sundays. Book a table online in under a minute.">
+  <meta name="theme-color" content="#17120E">
+  <meta name="robots" content="noindex, follow">
+  
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Aurelia">
+  <meta property="og:title" content="Aurelia — Coastal Mediterranean Kitchen in Savannah, GA">
+  <meta property="og:description" content="Wood-fired Mediterranean cooking, natural wine and a candlelit room on Bay Street. Dinner Tuesday to Saturday, brunch on Sundays. Book a table online in under a minute.">
+  <meta property="og:image" content="assets/img/og-restaurant.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="en_US">
+  
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Aurelia — Coastal Mediterranean Kitchen in Savannah, GA">
+  <meta name="twitter:description" content="Wood-fired Mediterranean cooking, natural wine and a candlelit room on Bay Street. Dinner Tuesday to Saturday, brunch on Sundays. Book a table online in under a minute.">
+  <meta name="twitter:image" content="assets/img/og-restaurant.jpg">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="stylesheet" href="assets/css/site.css">
+  <link rel="stylesheet" href="assets/css/sections.css">
+  <link rel="stylesheet" href="assets/css/theme.css">
+  <script>document.documentElement.className += " has-js";</script>
+  <script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  "name": "Aurelia",
+  "description": "Wood-fired Mediterranean cooking, natural wine and a candlelit room on Bay Street. Dinner Tuesday to Saturday, brunch on Sundays. Book a table online in under a minute.",
+  "image": "assets/img/og-restaurant.jpg",
+  "telephone": "(912) 555-0148",
+  "email": "reservations@aurelia.example",
+  "priceRange": "$$$",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "214 Bay Street",
+    "addressLocality": "Savannah",
+    "addressRegion": "GA",
+    "postalCode": "31401",
+    "addressCountry": "US"
+  },
+  "servesCuisine": [
+    "Mediterranean",
+    "Coastal"
+  ],
+  "acceptsReservations": "True",
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": 32.0809,
+    "longitude": -81.0912
+  }
+}</script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  
+  <div class="demo-bar" role="note">
+    <div class="wrap">
+      <span class="tag">Demo</span>
+      <span><b>Demo site.</b> Aurelia is a fictional restaurant. The menu, prices, reviews, hours and artwork are sample content.</span>
+      <a href="../../index.html">Built by Nile &amp; North</a>
+    </div>
+  </div>
+  
+
+  <header class="site-header" data-header>
+    <div class="wrap header-inner">
+      <a class="logo" href="#top" aria-label="Aurelia — home">
+        <span class="logo-mark">A</span>
+        <span>Aurelia<span class="logo-sub">Mediterranean Kitchen</span></span>
+      </a>
+      <nav class="nav" aria-label="Primary">
+        <a href="#menu">Menu</a><a href="#the-room">The Room</a><a href="#gallery">Gallery</a><a href="#visit">Visit</a><a href="#faq">FAQ</a>
+      </nav>
+      <div class="header-actions">
+        
+        <a class="header-phone" href="tel:">(912) 555-0148<span>Call us</span></a>
+        
+        <a class="btn btn--accent btn--header" href="#reserve">Book a table<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <button class="burger" type="button" data-burger aria-expanded="false" aria-controls="drawer" aria-label="Open menu">
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <div class="scrim" data-scrim hidden-aria="true"></div>
+  <aside class="drawer" id="drawer" data-drawer aria-hidden="true" aria-label="Mobile menu">
+    <div class="drawer-head">
+      <span class="logo"><span class="logo-mark">A</span><span>Aurelia</span></span>
+      <button class="drawer-close" type="button" data-drawer-close aria-label="Close menu">✕</button>
+    </div>
+    <nav aria-label="Mobile">
+      <a href="#menu">Menu<span>01</span></a><a href="#the-room">The Room<span>02</span></a><a href="#gallery">Gallery<span>03</span></a><a href="#visit">Visit<span>04</span></a><a href="#faq">FAQ<span>05</span></a>
+    </nav>
+    <a class="btn btn--accent" href="#reserve">Book a table</a>
+    <div class="drawer-meta">
+      <span>(912) 555-0148</span>
+      <span>reservations@aurelia.example</span>
+      <span>214 Bay St, Savannah</span>
+    </div>
+  </aside>
+
+  <main id="main">
+<!-- section: hero -->
+<section class="hero" id="top">
+  <div class="wrap">
+    <div class="hero-grid hero-grid--split">
+      <div class="hero-copy reveal">
+        <span class="eyebrow">Savannah · Est. 2019</span>
+        <h1>Coastal Mediterranean,<br><em>cooked over fire.</em></h1>
+        <p class="lede">Oak-fired fish, hand-rolled pasta and vegetables from three coastal farms. Forty-eight seats, one candlelit room, and a wine list built for long dinners.</p>
+        
+        <div class="hero-actions">
+          <a class="btn btn--accent" href="#reserve">Book a table <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn btn--ghost" href="#menu">See the menu</a>
+        </div>
+        
+        
+        <ul class="hero-facts">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Open Tue–Sat from 5pm</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Walk-ins at the bar</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg>Tasting menu for 6+</li>
+        </ul>
+        
+      </div>
+      
+      <div class="hero-media reveal">
+        <img src="assets/img/restaurant-hero.svg" alt="Overhead view of a plated dish on a cream ceramic plate" width="1000" height="1100" fetchpriority="high">
+        
+        <div class="hero-badge">
+          <span class="stars" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.6l2.9 5.9 6.5.95-4.7 4.6 1.1 6.45L12 17.45 6.2 20.5l1.1-6.45L2.6 9.45l6.5-.95z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.6l2.9 5.9 6.5.95-4.7 4.6 1.1 6.45L12 17.45 6.2 20.5l1.1-6.45L2.6 9.45l6.5-.95z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.6l2.9 5.9 6.5.95-4.7 4.6 1.1 6.45L12 17.45 6.2 20.5l1.1-6.45L2.6 9.45l6.5-.95z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.6l2.9 5.9 6.5.95-4.7 4.6 1.1 6.45L12 17.45 6.2 20.5l1.1-6.45L2.6 9.45l6.5-.95z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.6l2.9 5.9 6.5.95-4.7 4.6 1.1 6.45L12 17.45 6.2 20.5l1.1-6.45L2.6 9.45l6.5-.95z"/></svg></span>
+          <span><b>4.8 / 5</b>from 610 sample reviews</span>
+        </div>
+        
+      </div>
+      
+    </div>
+  </div>
+</section>
+
+<!-- section: marquee -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee-track">
+    <span>Wood-fired</span><span>Natural wine</span><span>Coastal farms</span><span>48 seats</span><span>Since 2019</span><span>Private dining</span><span>Wood-fired</span><span>Natural wine</span><span>Coastal farms</span><span>48 seats</span><span>Since 2019</span><span>Private dining</span>
+  </div>
+</div>
+
+<!-- section: trust-strip -->
+<div class="trust-strip">
+  <div class="wrap">
+    <ul>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M12 3l7 3v6c0 4.2-3 7.6-7 9-4-1.4-7-4.8-7-9V6z"/><path d="m9 12 2 2 4-4"/></svg>Reserve in under a minute</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M4 20c0-8 5-14 16-15 1 11-5 16-13 16"/><path d="M4.5 19.5C8 15 12 12 16.5 10"/></svg>Produce from three coastal farms</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7.5V12l3.2 2"/></svg>Dinner served until 10pm</li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><circle cx="9" cy="8.5" r="3.4"/><path d="M2.8 20a6.2 6.2 0 0 1 12.4 0"/><path d="M16.5 5.6a3.4 3.4 0 0 1 0 6.4"/></svg>Groups up to 22 seated</li>
+    </ul>
+  </div>
+</div>
+
+<!-- section: split -->
+<section class="section section--surface" id="the-room">
+  <div class="wrap">
+    <div class="split">
+      <div class="reveal">
+        <span class="eyebrow">The room</span>
+        <h2>A small kitchen that cooks with the season, not the calendar.</h2>
+        <div class="stack" style="margin-top:1.15rem"><p class="lede">Aurelia began as a six-table wine bar in 2019. The kitchen still runs on two wood-fired ovens and whatever the boats bring in that morning — whole fish, clams, fennel, bitter greens.</p><p style="margin-top:1rem">Chef-owner Lina Haddad cooks the food she grew up with on the Levantine coast, pulled toward the Atlantic. Nothing on the menu travels more than 180 miles except the olive oil and the wine.</p></div>
+        
+        <ul class="card-list" style="margin-top:1.35rem">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Daily whole fish, filleted at the table</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Hand-rolled pasta made each afternoon</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>A 90-bottle list of low-intervention wine</span></li>
+        </ul>
+        
+        
+        <div class="stat-row">
+          <div class="stat"><b>48</b><span>Seats</span></div><div class="stat"><b>3</b><span>Coastal farms</span></div><div class="stat"><b>2019</b><span>Opened</span></div>
+        </div>
+        
+        
+      </div>
+      
+      <div class="split-media reveal">
+        <div class="media-frame"><img src="assets/img/restaurant-interior.svg" alt="Warm dining room with brass lighting and set tables" width="900" height="760" loading="lazy"></div>
+      </div>
+      
+    </div>
+  </div>
+</section>
+
+<!-- section: menu -->
+<section class="section " id="menu">
+  <div class="wrap">
+    <div class="section-head section-head--row reveal">
+      <div>
+        <span class="eyebrow">Dinner menu</span>
+        <h2 style="margin-top:.6rem">What we are cooking this week</h2>
+        <p class="lede" style="margin-top:.9rem">The menu changes with the boats and the market. These are sample dishes and sample prices.</p>
+      </div>
+      <a class="btn btn--ghost" href="#reserve">Book a table</a>
+    </div>
+    <div class="menu-cols">
+      
+      <div class="reveal">
+        
+        <div class="menu-cat">
+          <div class="menu-cat-head">
+            <h3>To start</h3>
+            <span>Small plates</span>
+          </div>
+          <ul class="menu-list">
+            
+            <li class="menu-item">
+              <div class="menu-item-top">
+                <span class="menu-item-name">Charred flatbread<span class="tag-pill">V</span></span>
+                <span class="menu-item-dots"></span>
+                <span class="menu-item-price">$12</span>
+              </div>
+              <p class="menu-item-desc">Oak-oven pita, smoked butter, sea salt, olive oil from the Peloponnese.</p>
+            </li>
+            
+            <li class="menu-item">
+              <div class="menu-item-top">
+                <span class="menu-item-name">Grilled octopus</span>
+                <span class="menu-item-dots"></span>
+                <span class="menu-item-price">$19</span>
+              </div>
+              <p class="menu-item-desc">Charcoal octopus, fennel, preserved lemon, chilli oil.</p>
+            </li>
+            
+            <li class="menu-item">
+              <div class="menu-item-top">
+                <span class="menu-item-name">Clams &amp; white wine</span>
+                <span class="menu-item-dots"></span>
+                <span class="menu-item-price">$17</span>
+              </div>
+              <p class="menu-item-desc">Local clams, garlic, parsley, grilled sourdough for dipping.</p>
+            </li>
+            
+            <li class="menu-item">
+              <div class="menu-item-top">
+                <span class="menu-item-name">Whipped feta<span class="tag-pill">V</span></span>
+                <span class="menu-item-dots"></span>
+                <span class="menu-item-price">$14</span>
+              </div>
+              <p class="menu-item-desc">Feta, honey, toasted pistachio, warm pita.</p>
+            </li>
+            
+            <li class="menu-item">
+              <div class="menu-item-top">
+                <span class="menu-item-name">Tomatoes &amp; stone fruit<span class="tag-pill">VG</span></span>
+                <span class="menu-item-dots"></span>
+                <span class="menu-item-price">$15</span>
+              </div>
+              <p class="menu-item-desc">Heirloom tomatoes, peaches, basil, aged sherry vinegar.</p>
+            </li>
+            
+          </ul>
+        </div>
+        
+        <div class="menu-cat">
+          <div class="menu-cat-head">
+            <h3>From the fire</h3>
+            <span>Mains</span>
+          </div>
+          <ul class="menu-list">
+            
+            <li class="menu-item">
+              <div class="menu-item-top">
+                <span class="menu-item-name">Whole branzino</span>
+                <span class="menu-item-dots"></span>
+                <span class="menu-item-price">$42</span>
+              </div>
+              <p class="menu-item-desc">Wood-fired whole fish, lemon, capers, salsa verde. Serves one generously.</p>
+            </li>
+            
+            <li class="menu-item">
+              <div class="menu-item-top">
+                <span class="menu-item-name">Lamb shoulder for two</span>
+                <span class="menu-item-dots"></span>
+                <span class="menu-item-price">$68</span>
+              </div>
+              <p class="menu-item-desc">Slow-roasted overnight, sumac onions, charred flatbread.</p>
+            </li>
+            
+            <li class="menu-item">
+              <div class="menu-item-top">
+                <span class="menu-item-name">Hand-rolled cavatelli</span>
+                <span class="menu-item-dots"></span>
+                <span class="menu-item-price">$28</span>
+              </div>
+              <p class="menu-item-desc">Clams, saffron, breadcrumb, bottarga.</p>
+            </li>
+            
+            <li class="menu-item">
+              <div class="menu-item-top">
+                <span class="menu-item-name">Charred aubergine<span class="tag-pill">VG</span></span>
+                <span class="menu-item-dots"></span>
+                <span class="menu-item-price">$26</span>
+              </div>
+              <p class="menu-item-desc">Tahini, pomegranate, mint, crispy shallots.</p>
+            </li>
+            
+            <li class="menu-item">
+              <div class="menu-item-top">
+                <span class="menu-item-name">Dry-aged ribeye</span>
+                <span class="menu-item-dots"></span>
+                <span class="menu-item-price">$46</span>
+              </div>
+              <p class="menu-item-desc">400g, bone marrow butter, watercress, burnt onion.</p>
+            </li>
+            
+          </ul>
+        </div>
+        
+      </div>
+      
+      <div class="reveal">
+        
+        <div class="menu-cat">
+          <div class="menu-cat-head">
+            <h3>To finish</h3>
+            
+          </div>
+          <ul class="menu-list">
+            
+            <li class="menu-item">
+              <div class="menu-item-top">
+                <span class="menu-item-name">Olive oil cake</span>
+                <span class="menu-item-dots"></span>
+                <span class="menu-item-price">$12</span>
+              </div>
+              <p class="menu-item-desc">Orange blossom cream, candied lemon.</p>
+            </li>
+            
+            <li class="menu-item">
+              <div class="menu-item-top">
+                <span class="menu-item-name">Fig leaf ice cream</span>
+                <span class="menu-item-dots"></span>
+                <span class="menu-item-price">$10</span>
+              </div>
+              <p class="menu-item-desc">Burnt honey, toasted sesame, sea salt.</p>
+            </li>
+            
+            <li class="menu-item">
+              <div class="menu-item-top">
+                <span class="menu-item-name">Dark chocolate tart</span>
+                <span class="menu-item-dots"></span>
+                <span class="menu-item-price">$13</span>
+              </div>
+              <p class="menu-item-desc">70% chocolate, tahini caramel, crème fraîche.</p>
+            </li>
+            
+          </ul>
+        </div>
+        
+        <div class="menu-cat">
+          <div class="menu-cat-head">
+            <h3>By the glass</h3>
+            <span>Sample list</span>
+          </div>
+          <ul class="menu-list">
+            
+            <li class="menu-item">
+              <div class="menu-item-top">
+                <span class="menu-item-name">Assyrtiko, Santorini</span>
+                <span class="menu-item-dots"></span>
+                <span class="menu-item-price">$15</span>
+              </div>
+              <p class="menu-item-desc">Salt, citrus, volcanic finish.</p>
+            </li>
+            
+            <li class="menu-item">
+              <div class="menu-item-top">
+                <span class="menu-item-name">Skin-contact Malvasia</span>
+                <span class="menu-item-dots"></span>
+                <span class="menu-item-price">$14</span>
+              </div>
+              <p class="menu-item-desc">Apricot, orange peel, gentle tannin.</p>
+            </li>
+            
+            <li class="menu-item">
+              <div class="menu-item-top">
+                <span class="menu-item-name">Carignan, Corbières</span>
+                <span class="menu-item-dots"></span>
+                <span class="menu-item-price">$13</span>
+              </div>
+              <p class="menu-item-desc">Dark fruit, garrigue, low sulphur.</p>
+            </li>
+            
+            <li class="menu-item">
+              <div class="menu-item-top">
+                <span class="menu-item-name">House vermouth</span>
+                <span class="menu-item-dots"></span>
+                <span class="menu-item-price">$11</span>
+              </div>
+              <p class="menu-item-desc">Served over ice with an orange twist.</p>
+            </li>
+            
+          </ul>
+        </div>
+        
+        <div class="menu-cat">
+          <div class="menu-cat-head">
+            <h3>Sunday brunch</h3>
+            <span>11am–3pm</span>
+          </div>
+          <ul class="menu-list">
+            
+            <li class="menu-item">
+              <div class="menu-item-top">
+                <span class="menu-item-name">Shakshuka</span>
+                <span class="menu-item-dots"></span>
+                <span class="menu-item-price">$16</span>
+              </div>
+              <p class="menu-item-desc">Eggs baked in tomato and pepper, feta, sourdough.</p>
+            </li>
+            
+            <li class="menu-item">
+              <div class="menu-item-top">
+                <span class="menu-item-name">Labneh pancakes</span>
+                <span class="menu-item-dots"></span>
+                <span class="menu-item-price">$15</span>
+              </div>
+              <p class="menu-item-desc">Ricotta, honey, pistachio, orange.</p>
+            </li>
+            
+            <li class="menu-item">
+              <div class="menu-item-top">
+                <span class="menu-item-name">Bloody Mary</span>
+                <span class="menu-item-dots"></span>
+                <span class="menu-item-price">$12</span>
+              </div>
+              <p class="menu-item-desc">Horseradish, celery salt, house pickles.</p>
+            </li>
+            
+          </ul>
+        </div>
+        
+      </div>
+      
+    </div>
+    <p class="menu-note">Sample menu for demonstration only. V = vegetarian, VG = vegan. Please tell us about allergies — the kitchen handles nuts, shellfish and gluten.</p>
+  </div>
+</section>
+
+<!-- section: gallery -->
+<section class="section section--surface" id="gallery">
+  <div class="wrap">
+    <div class="section-head section-head--row reveal">
+      <div>
+        <span class="eyebrow">Gallery</span>
+        <h2 style="margin-top:.6rem">The room, the fire, the table</h2>
+      </div>
+      <p class="lede" style="max-width:34ch">Illustrated artwork created for this demo — no stock photography.</p>
+    </div>
+    <div class="gallery reveal">
+      
+      <figure>
+        <img src="assets/img/restaurant-g1.svg" alt="Citrus and olive oil detail" width="900" height="900" loading="lazy">
+        <figcaption>Charred citrus</figcaption>
+      </figure>
+      
+      <figure>
+        <img src="assets/img/restaurant-g2.svg" alt="Herbs on a plate" width="700" height="700" loading="lazy">
+        <figcaption>Market herbs</figcaption>
+      </figure>
+      
+      <figure>
+        <img src="assets/img/restaurant-g3.svg" alt="Red wine poured into a glass" width="700" height="700" loading="lazy">
+        <figcaption>Natural wine</figcaption>
+      </figure>
+      
+      <figure>
+        <img src="assets/img/restaurant-g4.svg" alt="Fresh bread crust" width="700" height="700" loading="lazy">
+        <figcaption>Oak-oven bread</figcaption>
+      </figure>
+      
+      <figure>
+        <img src="assets/img/restaurant-g5.svg" alt="Olive oil on a plate" width="700" height="700" loading="lazy">
+        <figcaption>First press</figcaption>
+      </figure>
+      
+    </div>
+    
+  </div>
+</section>
+
+<!-- section: hours -->
+<section class="section " id="hours">
+  <div class="wrap">
+    <div class="split">
+      <div class="reveal">
+        <span class="eyebrow">Opening hours</span>
+        <h2>When we are open</h2>
+        <div class="stack" style="margin-top:1rem"><p>Dinner Tuesday to Saturday, brunch on Sunday. The bar keeps six seats for walk-ins every night.</p></div>
+        <ul class="hours-list" data-hours style="margin-top:1.75rem">
+          
+          <li data-day="1" class="is-closed">
+            <span class="day">Monday</span>
+            <span class="time">Closed</span>
+          </li>
+          
+          <li data-day="2">
+            <span class="day">Tuesday</span>
+            <span class="time">5:00pm – 10:00pm</span>
+          </li>
+          
+          <li data-day="3">
+            <span class="day">Wednesday</span>
+            <span class="time">5:00pm – 10:00pm</span>
+          </li>
+          
+          <li data-day="4">
+            <span class="day">Thursday</span>
+            <span class="time">5:00pm – 10:00pm</span>
+          </li>
+          
+          <li data-day="5">
+            <span class="day">Friday</span>
+            <span class="time">5:00pm – 11:00pm</span>
+          </li>
+          
+          <li data-day="6">
+            <span class="day">Saturday</span>
+            <span class="time">5:00pm – 11:00pm</span>
+          </li>
+          
+          <li data-day="0">
+            <span class="day">Sunday</span>
+            <span class="time">11:00am – 3:00pm</span>
+          </li>
+          
+        </ul>
+        <p class="menu-note">Kitchen closes 30 minutes before the room. Sample hours for demonstration.</p>
+      </div>
+      <div class="reveal">
+        <div class="media-frame"><img src="assets/img/restaurant-interior.svg" alt="Dining room before service" width="900" height="760" loading="lazy"></div>
+        
+        <div class="card" style="margin-top:1.5rem">
+          <span class="open-pill">Now taking bookings</span>
+          <h3 style="margin-top:.35rem">Private dining for 10–22</h3>
+          <p>The back room seats 22 with its own menu and a dedicated server. Sample availability shown for this demo.</p>
+        </div>
+        
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- section: testimonials -->
+<section class="section " id="reviews">
+  <div class="wrap">
+    <div class="section-head section-head--row reveal">
+      <div>
+        <span class="eyebrow">Guests</span>
+        <h2 style="margin-top:.6rem">What people say after dinner</h2>
+      </div>
+      
+      <div style="text-align:right">
+        <span class="stars" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.6l2.9 5.9 6.5.95-4.7 4.6 1.1 6.45L12 17.45 6.2 20.5l1.1-6.45L2.6 9.45l6.5-.95z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.6l2.9 5.9 6.5.95-4.7 4.6 1.1 6.45L12 17.45 6.2 20.5l1.1-6.45L2.6 9.45l6.5-.95z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.6l2.9 5.9 6.5.95-4.7 4.6 1.1 6.45L12 17.45 6.2 20.5l1.1-6.45L2.6 9.45l6.5-.95z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.6l2.9 5.9 6.5.95-4.7 4.6 1.1 6.45L12 17.45 6.2 20.5l1.1-6.45L2.6 9.45l6.5-.95z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.6l2.9 5.9 6.5.95-4.7 4.6 1.1 6.45L12 17.45 6.2 20.5l1.1-6.45L2.6 9.45l6.5-.95z"/></svg></span>
+        <p class="small muted" style="margin-top:.4rem">4.8 average across 610 sample reviews</p>
+      </div>
+      
+    </div>
+    <div class="grid grid--3 reveal">
+      
+      <figure class="card quote">
+        <span class="stars" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.6l2.9 5.9 6.5.95-4.7 4.6 1.1 6.45L12 17.45 6.2 20.5l1.1-6.45L2.6 9.45l6.5-.95z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.6l2.9 5.9 6.5.95-4.7 4.6 1.1 6.45L12 17.45 6.2 20.5l1.1-6.45L2.6 9.45l6.5-.95z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.6l2.9 5.9 6.5.95-4.7 4.6 1.1 6.45L12 17.45 6.2 20.5l1.1-6.45L2.6 9.45l6.5-.95z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.6l2.9 5.9 6.5.95-4.7 4.6 1.1 6.45L12 17.45 6.2 20.5l1.1-6.45L2.6 9.45l6.5-.95z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.6l2.9 5.9 6.5.95-4.7 4.6 1.1 6.45L12 17.45 6.2 20.5l1.1-6.45L2.6 9.45l6.5-.95z"/></svg></span>
+        <blockquote>The branzino came out whole, split at the table, and tasted of the fire. We stayed three hours and nobody rushed us.</blockquote>
+        <figcaption><span class="avatar" aria-hidden="true">SR</span><span>Sample review<br><span class="tiny muted">Google review · sample</span></span></figcaption>
+      </figure>
+      
+      <figure class="card quote">
+        <span class="stars" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.6l2.9 5.9 6.5.95-4.7 4.6 1.1 6.45L12 17.45 6.2 20.5l1.1-6.45L2.6 9.45l6.5-.95z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.6l2.9 5.9 6.5.95-4.7 4.6 1.1 6.45L12 17.45 6.2 20.5l1.1-6.45L2.6 9.45l6.5-.95z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.6l2.9 5.9 6.5.95-4.7 4.6 1.1 6.45L12 17.45 6.2 20.5l1.1-6.45L2.6 9.45l6.5-.95z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.6l2.9 5.9 6.5.95-4.7 4.6 1.1 6.45L12 17.45 6.2 20.5l1.1-6.45L2.6 9.45l6.5-.95z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.6l2.9 5.9 6.5.95-4.7 4.6 1.1 6.45L12 17.45 6.2 20.5l1.1-6.45L2.6 9.45l6.5-.95z"/></svg></span>
+        <blockquote>Best wine list in the city for the price. The staff know every bottle and will pour you something you have never heard of.</blockquote>
+        <figcaption><span class="avatar" aria-hidden="true">SR</span><span>Sample review<br><span class="tiny muted">OpenTable · sample</span></span></figcaption>
+      </figure>
+      
+      <figure class="card quote">
+        <span class="stars" aria-hidden="true"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.6l2.9 5.9 6.5.95-4.7 4.6 1.1 6.45L12 17.45 6.2 20.5l1.1-6.45L2.6 9.45l6.5-.95z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.6l2.9 5.9 6.5.95-4.7 4.6 1.1 6.45L12 17.45 6.2 20.5l1.1-6.45L2.6 9.45l6.5-.95z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.6l2.9 5.9 6.5.95-4.7 4.6 1.1 6.45L12 17.45 6.2 20.5l1.1-6.45L2.6 9.45l6.5-.95z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.6l2.9 5.9 6.5.95-4.7 4.6 1.1 6.45L12 17.45 6.2 20.5l1.1-6.45L2.6 9.45l6.5-.95z"/></svg><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2.6l2.9 5.9 6.5.95-4.7 4.6 1.1 6.45L12 17.45 6.2 20.5l1.1-6.45L2.6 9.45l6.5-.95z"/></svg></span>
+        <blockquote>We booked the back room for twelve. Fixed menu, one bill, no fuss. It felt like a dinner party, not a restaurant booking.</blockquote>
+        <figcaption><span class="avatar" aria-hidden="true">SR</span><span>Sample review<br><span class="tiny muted">Private dining · sample</span></span></figcaption>
+      </figure>
+      
+    </div>
+    <p class="menu-note">Reviews above are sample content written for this demo.</p>
+  </div>
+</section>
+
+<!-- section: location -->
+<section class="section section--surface" id="visit">
+  <div class="wrap">
+    <div class="split split--wide-media">
+      <div class="reveal">
+        <span class="eyebrow">Find us</span>
+        <h2>Two blocks from the river</h2>
+        <p class="lede" style="margin-top:1rem">On Bay Street between Barnard and Jefferson. Street parking after 6pm, and the city garage on Bryan is a four-minute walk.</p>
+        <address class="address" style="margin-top:1.75rem">
+          214 Bay Street<br>Savannah, GA 31401<br>United States
+        </address>
+        <div class="contact-rows">
+          <div class="contact-row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 3.5h3l1.5 4-2 1.4a12 12 0 0 0 5.6 5.6l1.4-2 4 1.5v3a2 2 0 0 1-2.2 2A17 17 0 0 1 4.5 5.7 2 2 0 0 1 6.5 3.5Z"/></svg><a href="tel:9125550148">(912) 555-0148</a></div>
+          <div class="contact-row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6.5 8.5 6 8.5-6"/></svg><a href="mailto:reservations@aurelia.example">reservations@aurelia.example</a></div>
+          <div class="contact-row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s7-5.2 7-11a7 7 0 1 0-14 0c0 5.8 7 11 7 11Z"/><circle cx="12" cy="10" r="2.6"/></svg><span>Four minutes on foot from the Bay Street riverfront stop.</span></div>
+        </div>
+        <div class="hero-actions" style="margin-top:1.75rem"><a class="btn btn--ghost" href="#visit">Get directions <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn btn--accent" href="#reserve">Book a table</a></div>
+      </div>
+      <div class="split-media reveal">
+        <div class="map-card">
+          <img src="assets/img/map-restaurant.svg" alt="Stylised map showing the restaurant location" width="900" height="620" loading="lazy">
+        </div>
+        <p class="tiny muted" style="margin-top:.75rem">Illustrated map for the demo — no live map is loaded, so nothing tracks a visitor.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- section: cta-band -->
+<section class="cta-band" id="reserve">
+  <div class="wrap">
+    <div class="reveal">
+      <span class="eyebrow">Reservations</span>
+      <h2 style="margin-top:.75rem">Your table is two clicks away.</h2>
+      <p>Dinner Tuesday to Saturday, brunch Sunday. Groups of seven or more are handled by the team directly.</p>
+    </div>
+    
+    <div class="cta-actions reveal">
+      <a class="btn btn--accent" href="#reserve">Book a table <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn btn--light" href="tel:+19125550148">Call (912) 555-0148</a>
+    </div>
+    
+  </div>
+</section>
+
+<!-- section: faq -->
+<section class="section " id="faq">
+  <div class="wrap wrap--narrow">
+    <div class="section-head reveal" style="text-align:center;justify-items:center;margin-inline:auto">
+      <span class="eyebrow eyebrow--plain">Good to know</span>
+      <h2>Questions we get most</h2>
+      
+    </div>
+    <div class="faq reveal">
+      
+      <details>
+        <summary>Do you take walk-ins?</summary>
+        <div>Yes — six bar seats are kept for walk-ins every night, first come, first served. The dining room is booking-only on Fridays and Saturdays.</div>
+      </details>
+      
+      <details>
+        <summary>Can you cater for allergies or vegan guests?</summary>
+        <div>The kitchen handles nuts, shellfish and gluten, and can build a full vegan menu with a day's notice. Tell us when you book and the kitchen will call you back.</div>
+      </details>
+      
+      <details>
+        <summary>Is there a dress code?</summary>
+        <div>No. Most guests arrive smart-casual. The room is candlelit and the floor is old, so leave the stilettos at home if you can.</div>
+      </details>
+      
+      <details>
+        <summary>How do private dining and large groups work?</summary>
+        <div>The back room seats up to 22 with a fixed four-course menu and a dedicated server. Groups of seven or more in the main room are seated at one table with a set menu.</div>
+      </details>
+      
+    </div>
+    <p class="small muted" style="text-align:center;margin-top:1.75rem">Demo content — this is a sample site, not a working reservation system.</p>
+  </div>
+</section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <span class="logo"><span class="logo-mark">A</span><span>Aurelia</span></span>
+          <p>A 48-seat kitchen on Bay Street serving coastal Mediterranean food cooked over oak and charcoal, with a short list of natural wine.</p>
+          <p class="sample-note">Demo site: this restaurant does not exist. All names, prices, reviews and imagery are sample content created by Nile &amp; North.</p>
+        </div>
+        
+        <div class="footer-col">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="#menu">Dinner menu</a></li><li><a href="#the-room">The room</a></li><li><a href="#gallery">Gallery</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-col">
+          <h4>Plan a visit</h4>
+          <ul>
+            <li><a href="#reserve">Book a table</a></li><li><a href="#hours">Opening hours</a></li><li><a href="#faq">Private dining</a></li>
+          </ul>
+        </div>
+        
+        <div class="footer-col">
+          <h4>Visit</h4>
+          <ul>
+            <li>214 Bay Street</li>
+            <li>Savannah, GA 31401</li>
+            <li><a href="tel:9125550148">(912) 555-0148</a></li>
+            <li><a href="mailto:reservations@aurelia.example">reservations@aurelia.example</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© <span data-year>2026</span> Aurelia. Sample project — not a real business.</span>
+        <span>Site design &amp; build by <a href="../../index.html">Nile &amp; North</a> — fictional demo project.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/site.js" defer></script>
+</body>
+</html>
