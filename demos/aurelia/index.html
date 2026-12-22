@@ -80,7 +80,7 @@
       </nav>
       <div class="header-actions">
         
-        <a class="header-phone" href="tel:">(912) 555-0148<span>Call us</span></a>
+        <a class="header-phone" href="tel:+19125550148">(912) 555-0148<span>Call us</span></a>
         
         <a class="btn btn--accent btn--header" href="#reserve">Book a table<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
         <button class="burger" type="button" data-burger aria-expanded="false" aria-controls="drawer" aria-label="Open menu">
@@ -542,19 +542,6 @@
   </div>
 </section>
 
-<!-- section: testimonials -->
-<section class="section " id="reviews">
-  <div class="wrap">
-    <div class="section-head reveal">
-      <div>
-        <span class="eyebrow">Reviews</span>
-        <h2 style="margin-top:.6rem">We'd rather earn reviews than write them</h2>
-        <p class="lede" style="margin-top:1.1rem">When guests start leaving real reviews, they will appear here, pulled from Google or added by hand.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
 <!-- section: location -->
 <section class="section section--surface" id="visit">
   <div class="wrap">
@@ -593,9 +580,82 @@
     </div>
     
     <div class="cta-actions reveal">
-      <a class="btn btn--accent" href="#reserve">Book a table <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn btn--light" href="tel:+19125550148">Call (912) 555-0148</a>
+      <a class="btn btn--accent" href="#contact">Book a table <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><a class="btn btn--light" href="tel:+19125550148">Call (912) 555-0148</a>
     </div>
     
+  </div>
+</section>
+
+<!-- section: contact -->
+<section class="section section--surface" id="contact">
+  <div class="wrap">
+    <div class="split">
+      <div class="reveal">
+        <span class="eyebrow">Reservations</span>
+        <h2>Ask for a table</h2>
+        <div class="stack" style="margin-top:1rem"><p class="lede">Send the date, the time and how many of you. We reply the same day the room is open, and groups of seven or more are handled by the team directly.</p></div>
+        <ul class="card-list" style="margin-top:1.5rem">
+          <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Same-day reply, Tuesday to Sunday</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>No card needed to hold a table</span></li><li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span>Allergies and vegan menus taken when you book</span></li>
+        </ul>
+        <div class="contact-rows" style="margin-top:1.75rem">
+          <div class="contact-row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.5 3.5h3l1.5 4-2 1.4a12 12 0 0 0 5.6 5.6l1.4-2 4 1.5v3a2 2 0 0 1-2.2 2A17 17 0 0 1 4.5 5.7 2 2 0 0 1 6.5 3.5Z"/></svg><a href="tel:9125550148">(912) 555-0148</a></div>
+          <div class="contact-row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3.5 6.5 8.5 6 8.5-6"/></svg><a href="mailto:reservations@aurelia.example">reservations@aurelia.example</a></div>
+          <div class="contact-row"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7.5V12l3.2 2"/></svg><span>Dinner Tue–Sat from 5pm, brunch Sunday</span></div>
+        </div>
+      </div>
+      <div class="reveal">
+        <form class="form-card" data-demo-form novalidate>
+          <div class="form-grid">
+            <div class="field">
+              <label for="field-name">Your name <span aria-hidden="true">*</span></label>
+              <input id="field-name" name="name" type="text" placeholder="First and last name" data-required autocomplete="name">
+              <span class="err">Please check this field.</span>
+            </div>
+            <div class="field">
+              <label for="field-email">Email <span aria-hidden="true">*</span></label>
+              <input id="field-email" name="email" type="email" placeholder="you@example.com" data-required autocomplete="email">
+              <span class="err">Please check this field.</span>
+            </div>
+            <div class="field">
+              <label for="field-phone">Phone</label>
+              <input id="field-phone" name="phone" type="tel" placeholder="(912) 555-0000" autocomplete="tel">
+              <span class="hint">Optional, but faster if the room is nearly full.</span>
+              <span class="err">Please check this field.</span>
+            </div>
+            <div class="field">
+              <label for="field-date">Date <span aria-hidden="true">*</span></label>
+              <input id="field-date" name="date" type="text" placeholder="Friday 12 June" data-required>
+              <span class="err">Please check this field.</span>
+            </div>
+            <div class="field">
+              <label for="field-party">How many <span aria-hidden="true">*</span></label>
+              <select id="field-party" name="party" data-required>
+                <option value="1">1</option><option value="2">2</option><option value="3">3</option><option value="4">4</option><option value="5">5</option><option value="6">6</option><option value="7 or more">7 or more</option>
+              </select>
+              <span class="err">Please check this field.</span>
+            </div>
+            <div class="field">
+              <label for="field-time">Time</label>
+              <input id="field-time" name="time" type="text" placeholder="7:30pm">
+              <span class="err">Please check this field.</span>
+            </div>
+            <div class="field span-2">
+              <label for="field-notes">Anything we should know</label>
+              <textarea id="field-notes" name="notes" rows="4" placeholder="Allergies, a birthday, a high chair, the back room…"></textarea>
+              <span class="err">Please check this field.</span>
+            </div>
+            <div class="span-2">
+              <button class="btn btn--accent" type="submit" style="width:100%">Ask for a table <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+              <p class="form-note">Demo form: nothing is sent and no data leaves this page. The real form posts to the address set at deployment.</p>
+            </div>
+          </div>
+          <div class="form-status" data-form-status>
+            <b>Thanks — that is the demo working.</b>
+            On the live site this would email the booking to the restaurant and show a confirmation. Nothing was sent from this demo.
+          </div>
+        </form>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -655,7 +715,7 @@
         <div class="footer-col">
           <h4>Plan a visit</h4>
           <ul>
-            <li><a href="#reserve">Book a table</a></li><li><a href="#hours">Opening hours</a></li><li><a href="#faq">Private dining</a></li>
+            <li><a href="#contact">Book a table</a></li><li><a href="#hours">Opening hours</a></li><li><a href="#faq">Private dining</a></li>
           </ul>
         </div>
         
